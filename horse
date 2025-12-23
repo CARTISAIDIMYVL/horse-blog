@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wild Horses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Horses in the Wild</h1>
+    <p>Freedom, strength, and survival</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wild.html">Life in the Wild</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>The Spirit of Freedom</h2>
+      <p>
+        Wild horses roam vast landscapes, living by instinct and herd bonds.
+        They symbolize freedom and resilience, surviving in harsh environments
+        without human control.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Where They Live</h2>
+      <p>
+        From open plains to deserts and mountain ranges, wild horses adapt
+        to nature’s challenges using strength, memory, and teamwork.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wild Horse Blog</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Life in the Wild</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Life in the Wild</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wild.html">Life in the Wild</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Herd Life</h2>
+      <p>
+        Wild horses live in herds led by a dominant mare.
+        Each horse has a role, and strong social bonds keep the group safe.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Survival</h2>
+      <p>
+        They travel long distances for water and food, relying on memory
+        and communication to survive changing seasons.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wild Horse Blog</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Wild Horses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About Wild Horses</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wild.html">Life in the Wild</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Are They Truly Wild?</h2>
+      <p>
+        Many wild horses are descendants of domesticated horses
+        that returned to the wild, adapting fully to nature again.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Why They Matter</h2>
+      <p>
+        Wild horses play an important role in ecosystems and human culture,
+        reminding us of nature’s independence and power.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wild Horse Blog</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Wild Horses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About Wild Horses</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="wild.html">Life in the Wild</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Are They Truly Wild?</h2>
+      <p>
+        Many wild horses are descendants of domesticated horses
+        that returned to the wild, adapting fully to nature again.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Why They Matter</h2>
+      <p>
+        Wild horses play an important role in ecosystems and human culture,
+        reminding us of nature’s independence and power.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Wild Horse Blog</p>
+  </footer>
+</body>
+</html>
